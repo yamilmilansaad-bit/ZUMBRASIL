@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Zumbrasil - Precios Eléctricos</title>
+    <style>
+        /* (Se mantienen los estilos anteriores del body, nav y hero) */
+        body { background-color: #050505; color: white; font-family: 'Arial Black', sans-serif; margin: 0; padding: 0; }
+        
+        /* ESTILOS DE LA SECCIÓN DE PRECIOS */
+        .pricing-section {
+            padding: 80px 50px;
+            text-align: center;
+            background: #000;
+        }
+
+        .pricing-section h2 {
+            font-size: 3rem;
+            margin-bottom: 50px;
+            text-transform: uppercase;
+            color: #fff;
+            text-shadow: 0 0 10px rgba(255,255,255,0.5);
+        }
+
+        .pricing-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .price-card {
+            background: #111;
+            padding: 40px 20px;
+            border-radius: 20px;
+            transition: transform 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .price-card:hover { transform: translateY(-10px); }
+
+        /* Colores Eléctricos para los Planes */
+        .plan-basic { border: 3px solid #FFA500; box-shadow: 0 0 20px #FFA500; } /* Naranja */
+        .plan-pro { border: 3px solid #39FF14; box-shadow: 0 0 30px #39FF14; transform: scale(1.05); } /* Verde (Destacado) */
+        .plan-vip { border: 3px solid #BD00FF; box-shadow: 0 0 20px #BD00FF; } /* Morado */
+
+        .price-card h3 { font-size: 1.8rem; margin-bottom: 10px; }
+        .price-card .cost { font-size: 3rem; margin: 20px 0; color: #fff; }
+        .price-card ul { list-style: none; padding: 0; margin-bottom: 30px; line-height: 2; }
+
+        .btn-buy {
+            display: inline-block;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            color: #000;
+            background: #fff;
+        }
+
+        /* (Se mantienen estilos de botones y cards anteriores) */
+    </style>
+</head>
+<body>
+
+    <!-- ... (Nav y Hero se mantienen igual) ... -->
+
+    <section class="pricing-section">
+        <h2>Elige tu Plan Zumbrasil</h2>
+        <div class="pricing-container">
+            
+            <!-- Plan Básico -->
+            <div class="price-card plan-basic">
+                <h3>PASE DIARIO</h3>
+                <div class="cost">$10</div>
+                <ul>
+                    <li>1 Clase de Zumba</li>
+                    <li>Acceso a Vestidores</li>
+                    <li>Agua Incluida</li>
+                </ul>
+                <a href="#" class="btn-buy" style="background: #FFA500;">COMPRAR</a>
+            </div>
+
+            <!-- Plan Pro (Recomendado) -->
+            <div class="price-card plan-pro">
+                <div style="position:absolute; top:10px; right:-30px; background:#39FF14; color:#000; padding:5px 40px; transform:rotate(45deg); font-size:0.8rem;">POPULAR</div>
+                <h3>MENSUAL PRO</h3>
+                <div class="cost">$45</div>
+                <ul>
+                    <li>Clases Ilimitadas</li>
+                    <li>Acceso a Eventos Especiales</li>
+                    <li>1 Invitado por Semana</li>
+                </ul>
+                <a href="#" class="btn-buy" style="background: #39FF14;">¡SUSCRIBIRME!</a>
+            </div>
+
+            <!-- Plan VIP -->
+            <div class="price-card plan-vip">
+                <h3>VIP ANUAL</h3>
+                <div class="cost">$400</div>
+                <ul>
+                    <li>Todo Incluido</li>
+                    <li>Camiseta Oficial Zumbrasil</li>
+                    <li>Asesoría Nutricional</li>
+                </ul>
+                <a href="#" class="btn-buy" style="background: #BD00FF; color: white;">COMPRAR</a>
+            </div>
+
+        </div>
+    </section>
+
+</body>
+</html>
